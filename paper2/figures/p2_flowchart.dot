@@ -1,0 +1,51 @@
+// Supplement Figure S1: the analysis as carried out, with its decision procedures (supplement S2: S, 1-14).
+// Exploratory; never preregistered. Main steps run down the middle; yellow notes on the right are the
+// decisions that changed a step; red octagons are the stop rules. Labels in the paper's terms (2026-11-28).
+// Rendered by paper2/R/p2_07_figures.R (p2_figures()).
+digraph p2 {
+  graph [rankdir=TB, fontname="Helvetica", fontsize=11, bgcolor="#fcfcfb", nodesep=0.4, ranksep=0.32, pad=0.3,
+         labelloc=t, newrank=true,
+         label=<<B>The analysis procedure in detail</B><BR/><FONT COLOR="#52514e">US PISA 2012 · 139 schools · 4,460 students · 6 outcomes × 5 PVs · exploratory, not preregistered</FONT><BR/><FONT COLOR="#52514e">yellow = decisions made during the analysis (supplement S2) · red = stop rules</FONT><BR/> >];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, color="#2a78d6",
+         fillcolor="#eef4fc", fontcolor="#0b0b0b", penwidth=1.1, margin="0.16,0.08", width=5.6];
+  edge  [color="#52514e", arrowsize=0.7, penwidth=1.0, fontname="Helvetica", fontsize=9, fontcolor="#52514e"];
+
+  // ---- main spine
+  s1 [label=<<B>1  Starting point</B>: the earlier two-level analysis of the same data<BR/>sample, weights, SES composite, OTL = FAMCONC (missing for 1/3: FIML), its model (PM1 without labels)<BR/>one-level comparison: the school-means estimate (Wang &amp; Zhang, 2026b)>];
+  s2 [label=<<B>2  Inputs</B>, written by R: 150 Mplus inputs = 5 models × 6 outcomes × 5 PVs<BR ALIGN="LEFT"/>PM1: the earlier model with effect labels (observed means, random slope, school covariates)<BR ALIGN="LEFT"/>PM2 / SEM2: random intercept, observed / latent school means, school covariates<BR ALIGN="LEFT"/>PM3 / SEM3: PM2 / SEM2 without the school covariates<BR ALIGN="LEFT"/>all: the same MODEL CONSTRAINT for IE, TE, PM, ΔIE, ΔPM<BR ALIGN="LEFT"/>>];
+  s3 [label=<<B>3  Tests of the code</B> before any run (simulated data)<BR/>the inputs, the parser and the pooling reproduce the earlier analysis>];
+  s4 [label=<<B>4  Runs</B>: R → MplusAutomation → Mplus 9.1<BR/>TWOLEVEL (RANDOM) · MLR · weights at both levels · FIML>];
+  s5 [label=<<B>5  Convergence</B> per run: normal end, no SE / non-positive-definite / saddle-point warning<BR/>retries: PM1 up to 2, the others 1 · <B>150 / 150 accepted</B> (6 PM1 runs after one retry)>];
+  s6 [shape=diamond, style="filled", width=3.4, margin="0.04,0.04", label=<<B>6  Check against the</B><BR/><B>earlier analysis</B> (126 checks)<BR/>run 1: 110 / 126 · run 2: <B>126 / 126</B>>];
+  s7 [label=<<B>7  Pooling</B> over 5 PVs: Rubin's rules, Barnard–Rubin df<BR/>delta-method 95% CIs: a, b, c′, IE, TE, ΔIE (in PISA points)>];
+  s8 [label=<<B>8  Monte Carlo 95% CIs</B> (10,000 draws per PV, stacked over PVs)<BR/>PM<SUB>W</SUB>, PM<SUB>B</SUB>, ΔPM · R²<SUB>W</SUB>, R²<SUB>B</SUB> · f<SUB>W</SUB>, f<SUB>B</SUB>, Δf · ICCs of SES, OTL, achievement<BR/>check: Monte Carlo mean and SD of IE<SUB>B</SUB> against Mplus>];
+  s9 [label=<<B>9  Explained variance, one-level comparison, sensitivity</B> (no new runs)<BR/>R² per level and shares of total variance · the one-level triangle implied by SEM3<BR/>omitted-confounder sensitivity: robustness value · ITCV · % bias to invalidate>];
+  s9f [label=<<B>9a  Model fit</B> (all 150 runs): χ², CFI, TLI, RMSEA, SRMR, LL, AIC, BIC<BR/>SEM2 fits well, PM2 marginally (df 4) · PM3, SEM3 saturated · PM1: LL, AIC, BIC only>];
+  s10 [label=<<B>10  Reading</B> (rule from the plan): ΔIE &gt; 0 with 95% CI above 0 in PM1 <B>and</B> SEM2<BR/>met for <B>all 6 outcomes</B> · ΔPM &gt; 0 in 26 of 30 outcome-by-model cells (not problem solving)<BR/>within-school proportion 15–19% · latent means raise the between-school proportion by 4–16 points>];
+  s11 [label=<<B>11  Checks after the results</B><BR/>other OTL measures (Schmidt et al.'s index, EXPUREM) · computer-test takers only<BR/>between-school sensitivity · measurement error in OTL · replicate weights · variance shares>];
+  s12 [label=<<B>12  Paper and supplement</B>>];
+  s1 -> s2 -> s3 -> s4 -> s5 -> s6;
+  s6 -> s7 [label="  yes"]; s7 -> s8 -> s9 -> s9f -> s10 -> s11 -> s12;
+
+  // ---- decisions (right)
+  node [shape=note, style="filled", color="#c9a227", fillcolor="#fff6d9", width=0, fontsize=9];
+  dS  [label=<<B>S</B>  software: R drives Mplus<BR/>(lavaan, brms piloted, set aside)>];
+  d12 [label=<<B>1</B>  PM2 and ΔPM added<BR/><B>2</B>  scale: Mplus works in PV/10>];
+  d45 [label=<<B>4</B>  PM3, SEM3 without covariates<BR/><B>5</B>  R² per level<BR/><B>7</B>  parameter covariance printed>];
+  d3  [label=<<B>3</B>  run 1: 16 gaps, all in retried PVs (≤ 0.05 SE)<BR/>→ tolerance 0.05 in retried PVs only>];
+  d7  [label=<<B>7</B>  Monte Carlo CIs for ratios and R²<BR/>(a delta-method CI for PM<SUB>B</SUB> went above 1)>];
+  d6  [label=<<B>4 · 5 · 6</B>  one-level comparison, R²,<BR/>sensitivity: added after run 1>];
+  d8  [label=<<B>8</B>  fit read late: first SEM2 df 8, SRMR<SUB>B</SUB> .20<BR/>→ covariates related to latent school SES;<BR/>30 SEM2 runs redone (df 4)>];
+  d9  [label=<<B>9 · 10</B>  Schmidt et al.'s index and EXPUREM;<BR/>computer-test takers only<BR/><B>11–14</B>  checks asked for in review>];
+  {rank=same; s1; dS} {rank=same; s2; d12} {rank=same; s3; d45} {rank=same; s6; d3} {rank=same; s8; d7} {rank=same; s9; d6} {rank=same; s9f; d8} {rank=same; s11; d9}
+  edge [style=dashed, color="#c9a227", arrowhead=none];
+  s1 -> dS; s2 -> d12; s3 -> d45; s6 -> d3; s8 -> d7; s9 -> d6; s9f -> d8; s11 -> d9;
+
+  // ---- stop rules (left)
+  node [shape=octagon, style="filled", color="#c0392b", fillcolor="#fbeaea", fontsize=9];
+  x1 [label=<<B>Stop and report</B><BR/>no Bayes without asking>];
+  x2 [label=<<B>Stop and report</B><BR/>no result is used>];
+  {rank=same; x1; s5} {rank=same; x2; s6}
+  edge [style=solid, color="#c0392b", arrowhead=normal];
+  s5 -> x1 [label="  a run fails"]; s6 -> x2 [label="  no"];
+}

@@ -1,0 +1,30 @@
+# --- Data: never commit raw or derived data --------------------------------
+data/*
+!data/README.md
+*.sav
+*.sas7bdat
+*.dta
+*.zip
+*.rds
+*.RData
+*.dat
+
+# --- R / RStudio -----------------------------------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.pdf
+
+# --- Mplus: inputs (.inp) and outputs (.out) are committed; data and temporary files are not --
+*.gh5
+*.fscores
+savedata*

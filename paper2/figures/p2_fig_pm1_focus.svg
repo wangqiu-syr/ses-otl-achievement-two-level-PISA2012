@@ -1,0 +1,558 @@
+<svg width="999.00pt" height="1516.00pt" viewBox="0 0 999.00 1516.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="100%" height="100%" fill="#fcfcfb"/>
+<svg x="0" y="0.00" width="999" height="484"
+ viewBox="0.00 0.00 999.40 484.28" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 459.081)">
+<title>m1</title>
+<polygon fill="#fcfcfb" stroke="transparent" points="-25.2,25.2 -25.2,-459.081 974.2,-459.081 974.2,25.2 -25.2,25.2"/>
+<text text-anchor="start" x="26.4691" y="-420.981" font-family="Arial" font-weight="bold" font-size="11.00" fill="#000000">PM1 (two&#45;level path model) with pooled estimates. Mathematics</text>
+<text text-anchor="start" x="8" y="-411.781" font-family="Arial" font-size="9.00" fill="#52514e">squares = observed · circles = latent · gold = between schools · blue = within schools</text>
+<text text-anchor="start" x="180.4884" y="-400.981" font-family="Arial" font-size="11.00" fill="#000000"> </text>
+<g id="clust1" class="cluster">
+<title>cluster_b</title>
+<path fill="#fbf6e6" stroke="#c9a227" stroke-width="1.4" d="M20,-8C20,-8 445,-8 445,-8 451,-8 457,-14 457,-20 457,-20 457,-364 457,-364 457,-370 451,-376 445,-376 445,-376 20,-376 20,-376 14,-376 8,-370 8,-364 8,-364 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="start" x="16" y="-16.3" font-family="Arial" font-size="11.00" fill="#000000">Between schools &#160;</text>
+<text text-anchor="start" x="105.2496" y="-16.3" font-family="Arial" font-size="11.00" fill="#52514e">(Mplus %BETWEEN%)</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_w</title>
+<path fill="#ffffff" stroke="#52514e" stroke-width="1.4" d="M477,-8C477,-8 929,-8 929,-8 935,-8 941,-14 941,-20 941,-20 941,-364 941,-364 941,-370 935,-376 929,-376 929,-376 477,-376 477,-376 471,-376 465,-370 465,-364 465,-364 465,-20 465,-20 465,-14 471,-8 477,-8"/>
+<text text-anchor="start" x="473" y="-16.3" font-family="Arial" font-size="11.00" fill="#000000">Within schools &#160;</text>
+<text text-anchor="start" x="550.0077" y="-16.3" font-family="Arial" font-size="11.00" fill="#52514e">(Mplus %WITHIN%)</text>
+</g>
+<!-- sesb -->
+<g id="node1" class="node">
+<title>sesb</title>
+<polygon fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" points="196,-330 102,-330 102,-294 196,-294 196,-330"/>
+<text text-anchor="start" x="135.662" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">SESB</text>
+<text text-anchor="start" x="132.5504" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">observed</text>
+<text text-anchor="start" x="126.3276" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">school mean</text>
+</g>
+<!-- otlb -->
+<g id="node2" class="node">
+<title>otlb</title>
+<polygon fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" points="268,-199.2 174,-199.2 174,-163.2 268,-163.2 268,-199.2"/>
+<text text-anchor="start" x="207.942" y="-186.2" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">OTLB</text>
+<text text-anchor="start" x="204.5504" y="-178" font-family="Arial" font-size="8.00" fill="#000000">observed</text>
+<text text-anchor="start" x="198.3276" y="-170" font-family="Arial" font-size="8.00" fill="#000000">school mean</text>
+</g>
+<!-- sesb&#45;&gt;otlb -->
+<g id="edge4" class="edge">
+<title>sesb&#45;&gt;otlb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M142.9742,-293.8805C139.1101,-278.9763 136.1692,-257.6989 144.2155,-241.2 151.8073,-225.6329 165.6067,-212.9212 179.4347,-203.2705"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="180.8849,-205.2482 185.3447,-199.3226 178.163,-201.1737 180.8849,-205.2482"/>
+<text text-anchor="start" x="144" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;a_b = 0.573 &#160;</text>
+</g>
+<!-- yb -->
+<g id="node3" class="node">
+<title>yb</title>
+<ellipse fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" cx="393" cy="-312" rx="38" ry="38"/>
+<text text-anchor="start" x="389.6655" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">Y</text>
+<text text-anchor="start" x="379.4424" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">random</text>
+<text text-anchor="start" x="377.6632" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">intercept</text>
+</g>
+<!-- sesb&#45;&gt;yb -->
+<g id="edge6" class="edge">
+<title>sesb&#45;&gt;yb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M196.0457,-312C239.86,-312 304.7325,-312 347.907,-312"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="347.9085,-314.4501 354.9085,-312 347.9085,-309.5501 347.9085,-314.4501"/>
+<text text-anchor="start" x="249.3604" y="-317.7" font-family="Arial" font-size="9.00" fill="#52514e">c′_b = 41.7</text>
+</g>
+<!-- slope -->
+<g id="node4" class="node">
+<title>slope</title>
+<ellipse fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" cx="105" cy="-181.2" rx="29" ry="29"/>
+<text text-anchor="start" x="102.5" y="-186.2" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">s</text>
+<text text-anchor="start" x="91.4424" y="-178" font-family="Arial" font-size="8.00" fill="#000000">random</text>
+<text text-anchor="start" x="86.3272" y="-170" font-family="Arial" font-size="8.00" fill="#000000">SES slope</text>
+</g>
+<!-- sesb&#45;&gt;slope -->
+<g id="edge8" class="edge">
+<title>sesb&#45;&gt;slope</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M132.5304,-293.7545C123.5042,-282.559 113.1335,-267.4443 108,-252 104.4029,-241.1781 103.0175,-228.9107 102.7136,-217.6634"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="105.1619,-217.4258 102.6578,-210.445 100.2621,-217.4638 105.1619,-217.4258"/>
+</g>
+<!-- cov -->
+<g id="node5" class="node">
+<title>cov</title>
+<polygon fill="#ffffff" stroke="#a9a8a3" stroke-width="1.1" stroke-dasharray="5,2" points="360.4664,-94.7 169.5336,-94.7 169.5336,-58.7 360.4664,-58.7 360.4664,-94.7"/>
+<text text-anchor="start" x="178.5168" y="-79.1" font-family="Arial" font-size="8.00" fill="#000000">ICT resources · PRIV · TCSH · DISC · COGA</text>
+<text text-anchor="start" x="230.3312" y="-69.5" font-family="Arial" font-size="8.00" fill="#000000">SBXI (SESB × ICT)</text>
+</g>
+<!-- sesb&#45;&gt;cov -->
+<!-- sesw -->
+<g id="node9" class="node">
+<title>sesw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="641,-330 533,-330 533,-294 641,-294 641,-330"/>
+<text text-anchor="start" x="572.277" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">SESW</text>
+<text text-anchor="start" x="549.2072" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">student SES, centred</text>
+<text text-anchor="start" x="553.2104" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">at the school mean</text>
+</g>
+<!-- sesb&#45;&gt;sesw -->
+<!-- otlb&#45;&gt;yb -->
+<g id="edge5" class="edge">
+<title>otlb&#45;&gt;yb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M223.5552,-199.352C226.6486,-215.0975 233.294,-237.568 247.2186,-252 274.2496,-280.016 316.2488,-295.4225 348.2374,-303.5826"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="347.9311,-306.0298 355.3127,-305.3121 349.0946,-301.27 347.9311,-306.0298"/>
+<text text-anchor="start" x="247" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;b_b = 46.6 &#160;</text>
+</g>
+<!-- otlb&#45;&gt;cov -->
+<!-- otlw -->
+<g id="node10" class="node">
+<title>otlw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="735,-199.2 627,-199.2 627,-163.2 735,-163.2 735,-199.2"/>
+<text text-anchor="start" x="666.557" y="-186.2" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">OTLW</text>
+<text text-anchor="start" x="643.4312" y="-178" font-family="Arial" font-size="8.00" fill="#000000">student OTL, centred</text>
+<text text-anchor="start" x="646.7788" y="-170" font-family="Arial" font-size="8.00" fill="#000000">(FIML: 1/3 missing)</text>
+</g>
+<!-- otlb&#45;&gt;otlw -->
+<!-- yb&#45;&gt;cov -->
+<g id="edge7" class="edge">
+<title>yb&#45;&gt;cov</title>
+<path fill="none" stroke="#a9a8a3" stroke-width="1.2" stroke-dasharray="5,2" d="M360.6442,-280.1629C344.8633,-263.2288 326.6148,-241.364 314,-219.2 296.3411,-188.1737 299.6123,-176.9583 288,-143.2 282.3574,-126.7964 275.898,-108.1299 271.264,-94.758"/>
+<polygon fill="#a9a8a3" stroke="#a9a8a3" stroke-width="1.2" points="358.8658,-281.8482 365.4535,-285.2549 362.4281,-278.4836 358.8658,-281.8482"/>
+</g>
+<!-- yb&#45;&gt;sesw -->
+<!-- yw -->
+<g id="node11" class="node">
+<title>yw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="915,-330 821,-330 821,-294 915,-294 915,-330"/>
+<text text-anchor="start" x="864.6655" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">Y</text>
+<text text-anchor="start" x="845.3276" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">achievement</text>
+<text text-anchor="start" x="852.2196" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">(PV / 10)</text>
+</g>
+<!-- yb&#45;&gt;yw -->
+<g id="edge21" class="edge">
+<title>yb:n&#45;&gt;yw:n</title>
+<path fill="none" stroke="#c9a227" stroke-width="1.2" stroke-dasharray="5,2" d="M393,-350C393,-386.6127 432.512,-375.7623 468.3333,-383.3333 497.2863,-389.4527 705.608,-388.9295 734.6667,-383.3333 797.3392,-371.2637 868,-393.8242 868,-330"/>
+</g>
+<!-- sdot -->
+<g id="node15" class="node">
+<title>sdot</title>
+<ellipse fill="#c9a227" stroke="#c9a227" stroke-width="1.1" cx="724" cy="-312" rx="3.96" ry="3.96"/>
+</g>
+<!-- slope&#45;&gt;sdot -->
+<g id="edge18" class="edge">
+<title>slope&#45;&gt;sdot</title>
+<path fill="none" stroke="#c9a227" stroke-width="1.2" stroke-dasharray="5,2" d="M125.6468,-201.8694C133.7919,-208.6901 143.6692,-215.4786 154,-219.2 190.0831,-232.1979 817.3161,-213.6517 844,-241.2 847.3396,-244.6478 846.5235,-247.9169 844,-252 843.1956,-253.3016 762.7974,-292.923 734.065,-307.0538"/>
+<polygon fill="#c9a227" stroke="#c9a227" stroke-width="1.2" points="732.8948,-304.8989 727.6937,-310.1858 735.0566,-309.2964 732.8948,-304.8989"/>
+</g>
+<!-- cov&#45;&gt;slope -->
+<g id="edge9" class="edge">
+<title>cov:w&#45;&gt;slope:s</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M170,-76.7C128.1434,-76.7 107.3369,-104.6005 105.1864,-145.0557"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="102.7335,-145.1385 105,-152.2 107.6318,-145.2663 102.7335,-145.1385"/>
+</g>
+<!-- hb1 -->
+<!-- hb2 -->
+<!-- hb1&#45;&gt;hb2 -->
+<!-- hb3 -->
+<!-- hb2&#45;&gt;hb3 -->
+<!-- sesw&#45;&gt;otlw -->
+<g id="edge13" class="edge">
+<title>sesw&#45;&gt;otlw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M600.0703,-293.8128C616.6964,-270.6778 645.4518,-230.665 663.8318,-205.0893"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="665.9451,-206.3469 668.0407,-199.2327 661.966,-203.4873 665.9451,-206.3469"/>
+<text text-anchor="start" x="636" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;a_w = 0.131 &#160;</text>
+</g>
+<!-- sesw&#45;&gt;sdot -->
+<g id="edge15" class="edge">
+<title>sesw&#45;&gt;sdot</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M641.0508,-312C667.2964,-312 693.5421,-312 719.7877,-312"/>
+</g>
+<!-- otlw&#45;&gt;yw -->
+<g id="edge14" class="edge">
+<title>otlw&#45;&gt;yw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M706.7807,-199.2327C740.4437,-222.7788 799.3692,-263.9951 835.8936,-289.5427"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="834.8581,-291.8082 841.9985,-293.8128 837.6666,-287.793 834.8581,-291.8082"/>
+<text text-anchor="start" x="780" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;b_w = 30.0 &#160;</text>
+</g>
+<!-- hw1 -->
+<!-- hw2 -->
+<!-- hw1&#45;&gt;hw2 -->
+<!-- hw3 -->
+<!-- hw2&#45;&gt;hw3 -->
+<!-- sdot&#45;&gt;yw -->
+<g id="edge16" class="edge">
+<title>sdot&#45;&gt;yw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M728.1543,-312C740.8115,-312 780.0881,-312 813.806,-312"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="813.9051,-314.4501 820.9051,-312 813.905,-309.5501 813.9051,-314.4501"/>
+<text text-anchor="start" x="747.5934" y="-317.7" font-family="Arial" font-size="9.00" fill="#52514e">c′_w = 21.5</text>
+</g>
+</g>
+</svg>
+
+<svg x="0" y="484.00" width="999" height="484"
+ viewBox="0.00 0.00 999.40 484.28" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 459.081)">
+<title>m1</title>
+<polygon fill="#fcfcfb" stroke="transparent" points="-25.2,25.2 -25.2,-459.081 974.2,-459.081 974.2,25.2 -25.2,25.2"/>
+<text text-anchor="start" x="162.4561" y="-420.981" font-family="Arial" font-weight="bold" font-size="11.00" fill="#000000">Science</text>
+<text text-anchor="start" x="8" y="-411.781" font-family="Arial" font-size="9.00" fill="#52514e">squares = observed · circles = latent · gold = between schools · blue = within schools</text>
+<text text-anchor="start" x="180.4884" y="-400.981" font-family="Arial" font-size="11.00" fill="#000000"> </text>
+<g id="clust1" class="cluster">
+<title>cluster_b</title>
+<path fill="#fbf6e6" stroke="#c9a227" stroke-width="1.4" d="M20,-8C20,-8 445,-8 445,-8 451,-8 457,-14 457,-20 457,-20 457,-364 457,-364 457,-370 451,-376 445,-376 445,-376 20,-376 20,-376 14,-376 8,-370 8,-364 8,-364 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="start" x="16" y="-16.3" font-family="Arial" font-size="11.00" fill="#000000">Between schools &#160;</text>
+<text text-anchor="start" x="105.2496" y="-16.3" font-family="Arial" font-size="11.00" fill="#52514e">(Mplus %BETWEEN%)</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_w</title>
+<path fill="#ffffff" stroke="#52514e" stroke-width="1.4" d="M477,-8C477,-8 929,-8 929,-8 935,-8 941,-14 941,-20 941,-20 941,-364 941,-364 941,-370 935,-376 929,-376 929,-376 477,-376 477,-376 471,-376 465,-370 465,-364 465,-364 465,-20 465,-20 465,-14 471,-8 477,-8"/>
+<text text-anchor="start" x="473" y="-16.3" font-family="Arial" font-size="11.00" fill="#000000">Within schools &#160;</text>
+<text text-anchor="start" x="550.0077" y="-16.3" font-family="Arial" font-size="11.00" fill="#52514e">(Mplus %WITHIN%)</text>
+</g>
+<!-- sesb -->
+<g id="node1" class="node">
+<title>sesb</title>
+<polygon fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" points="196,-330 102,-330 102,-294 196,-294 196,-330"/>
+<text text-anchor="start" x="135.662" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">SESB</text>
+<text text-anchor="start" x="132.5504" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">observed</text>
+<text text-anchor="start" x="126.3276" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">school mean</text>
+</g>
+<!-- otlb -->
+<g id="node2" class="node">
+<title>otlb</title>
+<polygon fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" points="268,-199.2 174,-199.2 174,-163.2 268,-163.2 268,-199.2"/>
+<text text-anchor="start" x="207.942" y="-186.2" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">OTLB</text>
+<text text-anchor="start" x="204.5504" y="-178" font-family="Arial" font-size="8.00" fill="#000000">observed</text>
+<text text-anchor="start" x="198.3276" y="-170" font-family="Arial" font-size="8.00" fill="#000000">school mean</text>
+</g>
+<!-- sesb&#45;&gt;otlb -->
+<g id="edge4" class="edge">
+<title>sesb&#45;&gt;otlb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M142.9742,-293.8805C139.1101,-278.9763 136.1692,-257.6989 144.2155,-241.2 151.8073,-225.6329 165.6067,-212.9212 179.4347,-203.2705"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="180.8849,-205.2482 185.3447,-199.3226 178.163,-201.1737 180.8849,-205.2482"/>
+<text text-anchor="start" x="144" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;a_b = 0.573 &#160;</text>
+</g>
+<!-- yb -->
+<g id="node3" class="node">
+<title>yb</title>
+<ellipse fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" cx="393" cy="-312" rx="38" ry="38"/>
+<text text-anchor="start" x="389.6655" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">Y</text>
+<text text-anchor="start" x="379.4424" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">random</text>
+<text text-anchor="start" x="377.6632" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">intercept</text>
+</g>
+<!-- sesb&#45;&gt;yb -->
+<g id="edge6" class="edge">
+<title>sesb&#45;&gt;yb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M196.0457,-312C239.86,-312 304.7325,-312 347.907,-312"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="347.9085,-314.4501 354.9085,-312 347.9085,-309.5501 347.9085,-314.4501"/>
+<text text-anchor="start" x="249.3604" y="-317.7" font-family="Arial" font-size="9.00" fill="#52514e">c′_b = 41.1</text>
+</g>
+<!-- slope -->
+<g id="node4" class="node">
+<title>slope</title>
+<ellipse fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" cx="105" cy="-181.2" rx="29" ry="29"/>
+<text text-anchor="start" x="102.5" y="-186.2" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">s</text>
+<text text-anchor="start" x="91.4424" y="-178" font-family="Arial" font-size="8.00" fill="#000000">random</text>
+<text text-anchor="start" x="86.3272" y="-170" font-family="Arial" font-size="8.00" fill="#000000">SES slope</text>
+</g>
+<!-- sesb&#45;&gt;slope -->
+<g id="edge8" class="edge">
+<title>sesb&#45;&gt;slope</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M132.5304,-293.7545C123.5042,-282.559 113.1335,-267.4443 108,-252 104.4029,-241.1781 103.0175,-228.9107 102.7136,-217.6634"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="105.1619,-217.4258 102.6578,-210.445 100.2621,-217.4638 105.1619,-217.4258"/>
+</g>
+<!-- cov -->
+<g id="node5" class="node">
+<title>cov</title>
+<polygon fill="#ffffff" stroke="#a9a8a3" stroke-width="1.1" stroke-dasharray="5,2" points="360.4664,-94.7 169.5336,-94.7 169.5336,-58.7 360.4664,-58.7 360.4664,-94.7"/>
+<text text-anchor="start" x="178.5168" y="-79.1" font-family="Arial" font-size="8.00" fill="#000000">ICT resources · PRIV · TCSH · DISC · COGA</text>
+<text text-anchor="start" x="230.3312" y="-69.5" font-family="Arial" font-size="8.00" fill="#000000">SBXI (SESB × ICT)</text>
+</g>
+<!-- sesb&#45;&gt;cov -->
+<!-- sesw -->
+<g id="node9" class="node">
+<title>sesw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="641,-330 533,-330 533,-294 641,-294 641,-330"/>
+<text text-anchor="start" x="572.277" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">SESW</text>
+<text text-anchor="start" x="549.2072" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">student SES, centred</text>
+<text text-anchor="start" x="553.2104" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">at the school mean</text>
+</g>
+<!-- sesb&#45;&gt;sesw -->
+<!-- otlb&#45;&gt;yb -->
+<g id="edge5" class="edge">
+<title>otlb&#45;&gt;yb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M223.5552,-199.352C226.6486,-215.0975 233.294,-237.568 247.2186,-252 274.2496,-280.016 316.2488,-295.4225 348.2374,-303.5826"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="347.9311,-306.0298 355.3127,-305.3121 349.0946,-301.27 347.9311,-306.0298"/>
+<text text-anchor="start" x="247" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;b_b = 51.9 &#160;</text>
+</g>
+<!-- otlb&#45;&gt;cov -->
+<!-- otlw -->
+<g id="node10" class="node">
+<title>otlw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="735,-199.2 627,-199.2 627,-163.2 735,-163.2 735,-199.2"/>
+<text text-anchor="start" x="666.557" y="-186.2" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">OTLW</text>
+<text text-anchor="start" x="643.4312" y="-178" font-family="Arial" font-size="8.00" fill="#000000">student OTL, centred</text>
+<text text-anchor="start" x="646.7788" y="-170" font-family="Arial" font-size="8.00" fill="#000000">(FIML: 1/3 missing)</text>
+</g>
+<!-- otlb&#45;&gt;otlw -->
+<!-- yb&#45;&gt;cov -->
+<g id="edge7" class="edge">
+<title>yb&#45;&gt;cov</title>
+<path fill="none" stroke="#a9a8a3" stroke-width="1.2" stroke-dasharray="5,2" d="M360.6442,-280.1629C344.8633,-263.2288 326.6148,-241.364 314,-219.2 296.3411,-188.1737 299.6123,-176.9583 288,-143.2 282.3574,-126.7964 275.898,-108.1299 271.264,-94.758"/>
+<polygon fill="#a9a8a3" stroke="#a9a8a3" stroke-width="1.2" points="358.8658,-281.8482 365.4535,-285.2549 362.4281,-278.4836 358.8658,-281.8482"/>
+</g>
+<!-- yb&#45;&gt;sesw -->
+<!-- yw -->
+<g id="node11" class="node">
+<title>yw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="915,-330 821,-330 821,-294 915,-294 915,-330"/>
+<text text-anchor="start" x="864.6655" y="-317" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">Y</text>
+<text text-anchor="start" x="845.3276" y="-308.8" font-family="Arial" font-size="8.00" fill="#000000">achievement</text>
+<text text-anchor="start" x="852.2196" y="-300.8" font-family="Arial" font-size="8.00" fill="#000000">(PV / 10)</text>
+</g>
+<!-- yb&#45;&gt;yw -->
+<g id="edge21" class="edge">
+<title>yb:n&#45;&gt;yw:n</title>
+<path fill="none" stroke="#c9a227" stroke-width="1.2" stroke-dasharray="5,2" d="M393,-350C393,-386.6127 432.512,-375.7623 468.3333,-383.3333 497.2863,-389.4527 705.608,-388.9295 734.6667,-383.3333 797.3392,-371.2637 868,-393.8242 868,-330"/>
+</g>
+<!-- sdot -->
+<g id="node15" class="node">
+<title>sdot</title>
+<ellipse fill="#c9a227" stroke="#c9a227" stroke-width="1.1" cx="724" cy="-312" rx="3.96" ry="3.96"/>
+</g>
+<!-- slope&#45;&gt;sdot -->
+<g id="edge18" class="edge">
+<title>slope&#45;&gt;sdot</title>
+<path fill="none" stroke="#c9a227" stroke-width="1.2" stroke-dasharray="5,2" d="M125.6468,-201.8694C133.7919,-208.6901 143.6692,-215.4786 154,-219.2 190.0831,-232.1979 817.3161,-213.6517 844,-241.2 847.3396,-244.6478 846.5235,-247.9169 844,-252 843.1956,-253.3016 762.7974,-292.923 734.065,-307.0538"/>
+<polygon fill="#c9a227" stroke="#c9a227" stroke-width="1.2" points="732.8948,-304.8989 727.6937,-310.1858 735.0566,-309.2964 732.8948,-304.8989"/>
+</g>
+<!-- cov&#45;&gt;slope -->
+<g id="edge9" class="edge">
+<title>cov:w&#45;&gt;slope:s</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M170,-76.7C128.1434,-76.7 107.3369,-104.6005 105.1864,-145.0557"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="102.7335,-145.1385 105,-152.2 107.6318,-145.2663 102.7335,-145.1385"/>
+</g>
+<!-- hb1 -->
+<!-- hb2 -->
+<!-- hb1&#45;&gt;hb2 -->
+<!-- hb3 -->
+<!-- hb2&#45;&gt;hb3 -->
+<!-- sesw&#45;&gt;otlw -->
+<g id="edge13" class="edge">
+<title>sesw&#45;&gt;otlw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M600.0703,-293.8128C616.6964,-270.6778 645.4518,-230.665 663.8318,-205.0893"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="665.9451,-206.3469 668.0407,-199.2327 661.966,-203.4873 665.9451,-206.3469"/>
+<text text-anchor="start" x="636" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;a_w = 0.137 &#160;</text>
+</g>
+<!-- sesw&#45;&gt;sdot -->
+<g id="edge15" class="edge">
+<title>sesw&#45;&gt;sdot</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M641.0508,-312C667.2964,-312 693.5421,-312 719.7877,-312"/>
+</g>
+<!-- otlw&#45;&gt;yw -->
+<g id="edge14" class="edge">
+<title>otlw&#45;&gt;yw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M706.7807,-199.2327C740.4437,-222.7788 799.3692,-263.9951 835.8936,-289.5427"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="834.8581,-291.8082 841.9985,-293.8128 837.6666,-287.793 834.8581,-291.8082"/>
+<text text-anchor="start" x="780" y="-243.9" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;b_w = 31.7 &#160;</text>
+</g>
+<!-- hw1 -->
+<!-- hw2 -->
+<!-- hw1&#45;&gt;hw2 -->
+<!-- hw3 -->
+<!-- hw2&#45;&gt;hw3 -->
+<!-- sdot&#45;&gt;yw -->
+<g id="edge16" class="edge">
+<title>sdot&#45;&gt;yw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M728.1543,-312C740.8115,-312 780.0881,-312 813.806,-312"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="813.9051,-314.4501 820.9051,-312 813.905,-309.5501 813.9051,-314.4501"/>
+<text text-anchor="start" x="747.5934" y="-317.7" font-family="Arial" font-size="9.00" fill="#52514e">c′_w = 22.6</text>
+</g>
+</g>
+</svg>
+
+<svg x="0" y="968.00" width="999" height="548"
+ viewBox="0.00 0.00 999.40 547.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 522.481)">
+<title>m1</title>
+<polygon fill="#fcfcfb" stroke="transparent" points="-25.2,25.2 -25.2,-522.481 974.2,-522.481 974.2,25.2 -25.2,25.2"/>
+<text text-anchor="start" x="150.8445" y="-484.381" font-family="Arial" font-weight="bold" font-size="11.00" fill="#000000">Print reading</text>
+<text text-anchor="start" x="8" y="-475.181" font-family="Arial" font-size="9.00" fill="#52514e">squares = observed · circles = latent · gold = between schools · blue = within schools</text>
+<text text-anchor="start" x="180.4884" y="-464.381" font-family="Arial" font-size="11.00" fill="#000000"> </text>
+<g id="clust1" class="cluster">
+<title>cluster_b</title>
+<path fill="#fbf6e6" stroke="#c9a227" stroke-width="1.4" d="M20,-71.4C20,-71.4 445,-71.4 445,-71.4 451,-71.4 457,-77.4 457,-83.4 457,-83.4 457,-427.4 457,-427.4 457,-433.4 451,-439.4 445,-439.4 445,-439.4 20,-439.4 20,-439.4 14,-439.4 8,-433.4 8,-427.4 8,-427.4 8,-83.4 8,-83.4 8,-77.4 14,-71.4 20,-71.4"/>
+<text text-anchor="start" x="16" y="-79.7" font-family="Arial" font-size="11.00" fill="#000000">Between schools &#160;</text>
+<text text-anchor="start" x="105.2496" y="-79.7" font-family="Arial" font-size="11.00" fill="#52514e">(Mplus %BETWEEN%)</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_w</title>
+<path fill="#ffffff" stroke="#52514e" stroke-width="1.4" d="M477,-71.4C477,-71.4 929,-71.4 929,-71.4 935,-71.4 941,-77.4 941,-83.4 941,-83.4 941,-427.4 941,-427.4 941,-433.4 935,-439.4 929,-439.4 929,-439.4 477,-439.4 477,-439.4 471,-439.4 465,-433.4 465,-427.4 465,-427.4 465,-83.4 465,-83.4 465,-77.4 471,-71.4 477,-71.4"/>
+<text text-anchor="start" x="473" y="-79.7" font-family="Arial" font-size="11.00" fill="#000000">Within schools &#160;</text>
+<text text-anchor="start" x="550.0077" y="-79.7" font-family="Arial" font-size="11.00" fill="#52514e">(Mplus %WITHIN%)</text>
+</g>
+<!-- sesb -->
+<g id="node1" class="node">
+<title>sesb</title>
+<polygon fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" points="196,-393.4 102,-393.4 102,-357.4 196,-357.4 196,-393.4"/>
+<text text-anchor="start" x="135.662" y="-380.4" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">SESB</text>
+<text text-anchor="start" x="132.5504" y="-372.2" font-family="Arial" font-size="8.00" fill="#000000">observed</text>
+<text text-anchor="start" x="126.3276" y="-364.2" font-family="Arial" font-size="8.00" fill="#000000">school mean</text>
+</g>
+<!-- otlb -->
+<g id="node2" class="node">
+<title>otlb</title>
+<polygon fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" points="268,-262.6 174,-262.6 174,-226.6 268,-226.6 268,-262.6"/>
+<text text-anchor="start" x="207.942" y="-249.6" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">OTLB</text>
+<text text-anchor="start" x="204.5504" y="-241.4" font-family="Arial" font-size="8.00" fill="#000000">observed</text>
+<text text-anchor="start" x="198.3276" y="-233.4" font-family="Arial" font-size="8.00" fill="#000000">school mean</text>
+</g>
+<!-- sesb&#45;&gt;otlb -->
+<g id="edge4" class="edge">
+<title>sesb&#45;&gt;otlb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M142.9742,-357.2805C139.1101,-342.3763 136.1692,-321.0989 144.2155,-304.6 151.8073,-289.0329 165.6067,-276.3212 179.4347,-266.6705"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="180.8849,-268.6482 185.3447,-262.7226 178.163,-264.5737 180.8849,-268.6482"/>
+<text text-anchor="start" x="144" y="-307.3" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;a_b = 0.573 &#160;</text>
+</g>
+<!-- yb -->
+<g id="node3" class="node">
+<title>yb</title>
+<ellipse fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" cx="393" cy="-375.4" rx="38" ry="38"/>
+<text text-anchor="start" x="389.6655" y="-380.4" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">Y</text>
+<text text-anchor="start" x="379.4424" y="-372.2" font-family="Arial" font-size="8.00" fill="#000000">random</text>
+<text text-anchor="start" x="377.6632" y="-364.2" font-family="Arial" font-size="8.00" fill="#000000">intercept</text>
+</g>
+<!-- sesb&#45;&gt;yb -->
+<g id="edge6" class="edge">
+<title>sesb&#45;&gt;yb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M196.0457,-375.4C239.86,-375.4 304.7325,-375.4 347.907,-375.4"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="347.9085,-377.8501 354.9085,-375.4 347.9085,-372.9501 347.9085,-377.8501"/>
+<text text-anchor="start" x="249.3604" y="-381.1" font-family="Arial" font-size="9.00" fill="#52514e">c′_b = 37.0</text>
+</g>
+<!-- slope -->
+<g id="node4" class="node">
+<title>slope</title>
+<ellipse fill="#fff9e8" stroke="#c9a227" stroke-width="1.1" cx="105" cy="-244.6" rx="29" ry="29"/>
+<text text-anchor="start" x="102.5" y="-249.6" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">s</text>
+<text text-anchor="start" x="91.4424" y="-241.4" font-family="Arial" font-size="8.00" fill="#000000">random</text>
+<text text-anchor="start" x="86.3272" y="-233.4" font-family="Arial" font-size="8.00" fill="#000000">SES slope</text>
+</g>
+<!-- sesb&#45;&gt;slope -->
+<g id="edge8" class="edge">
+<title>sesb&#45;&gt;slope</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M132.5304,-357.1545C123.5042,-345.959 113.1335,-330.8443 108,-315.4 104.4029,-304.5781 103.0175,-292.3107 102.7136,-281.0634"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="105.1619,-280.8258 102.6578,-273.845 100.2621,-280.8638 105.1619,-280.8258"/>
+</g>
+<!-- cov -->
+<g id="node5" class="node">
+<title>cov</title>
+<polygon fill="#ffffff" stroke="#a9a8a3" stroke-width="1.1" stroke-dasharray="5,2" points="431.4664,-158.1 240.5336,-158.1 240.5336,-122.1 431.4664,-122.1 431.4664,-158.1"/>
+<text text-anchor="start" x="249.5168" y="-142.5" font-family="Arial" font-size="8.00" fill="#000000">ICT resources · PRIV · TCSH · DISC · COGA</text>
+<text text-anchor="start" x="301.3312" y="-132.9" font-family="Arial" font-size="8.00" fill="#000000">SBXI (SESB × ICT)</text>
+</g>
+<!-- sesb&#45;&gt;cov -->
+<!-- sesw -->
+<g id="node9" class="node">
+<title>sesw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="641,-393.4 533,-393.4 533,-357.4 641,-357.4 641,-393.4"/>
+<text text-anchor="start" x="572.277" y="-380.4" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">SESW</text>
+<text text-anchor="start" x="549.2072" y="-372.2" font-family="Arial" font-size="8.00" fill="#000000">student SES, centred</text>
+<text text-anchor="start" x="553.2104" y="-364.2" font-family="Arial" font-size="8.00" fill="#000000">at the school mean</text>
+</g>
+<!-- sesb&#45;&gt;sesw -->
+<!-- otlb&#45;&gt;yb -->
+<g id="edge5" class="edge">
+<title>otlb&#45;&gt;yb</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M223.5552,-262.752C226.6486,-278.4975 233.294,-300.968 247.2186,-315.4 274.2496,-343.416 316.2488,-358.8225 348.2374,-366.9826"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="347.9311,-369.4298 355.3127,-368.7121 349.0946,-364.67 347.9311,-369.4298"/>
+<text text-anchor="start" x="247" y="-307.3" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;b_b = 62.1 &#160;</text>
+</g>
+<!-- otlb&#45;&gt;cov -->
+<!-- otlw -->
+<g id="node10" class="node">
+<title>otlw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="641,-262.6 533,-262.6 533,-226.6 641,-226.6 641,-262.6"/>
+<text text-anchor="start" x="572.557" y="-249.6" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">OTLW</text>
+<text text-anchor="start" x="549.4312" y="-241.4" font-family="Arial" font-size="8.00" fill="#000000">student OTL, centred</text>
+<text text-anchor="start" x="552.7788" y="-233.4" font-family="Arial" font-size="8.00" fill="#000000">(FIML: 1/3 missing)</text>
+</g>
+<!-- otlb&#45;&gt;otlw -->
+<!-- yb&#45;&gt;cov -->
+<g id="edge7" class="edge">
+<title>yb&#45;&gt;cov</title>
+<path fill="none" stroke="#a9a8a3" stroke-width="1.2" stroke-dasharray="5,2" d="M367.4872,-337.3145C357.6049,-321.0499 347.0067,-301.4889 340,-282.6 324.4182,-240.5939 313.5955,-227.7869 321,-183.6 322.4259,-175.0911 325.3183,-166.0195 328.1862,-158.3744"/>
+<polygon fill="#a9a8a3" stroke="#a9a8a3" stroke-width="1.2" points="365.6116,-338.9401 371.3747,-343.608 369.7804,-336.365 365.6116,-338.9401"/>
+</g>
+<!-- yb&#45;&gt;sesw -->
+<!-- yw -->
+<g id="node11" class="node">
+<title>yw</title>
+<polygon fill="#eef4fc" stroke="#2a78d6" stroke-width="1.1" points="915,-393.4 821,-393.4 821,-357.4 915,-357.4 915,-393.4"/>
+<text text-anchor="start" x="864.6655" y="-380.4" font-family="Arial" font-weight="bold" font-size="10.00" fill="#000000">Y</text>
+<text text-anchor="start" x="845.3276" y="-372.2" font-family="Arial" font-size="8.00" fill="#000000">achievement</text>
+<text text-anchor="start" x="852.2196" y="-364.2" font-family="Arial" font-size="8.00" fill="#000000">(PV / 10)</text>
+</g>
+<!-- yb&#45;&gt;yw -->
+<g id="edge21" class="edge">
+<title>yb:n&#45;&gt;yw:n</title>
+<path fill="none" stroke="#c9a227" stroke-width="1.2" stroke-dasharray="5,2" d="M393,-413.4C393,-450.0127 432.512,-439.1623 468.3333,-446.7333 497.2863,-452.8527 705.608,-452.3295 734.6667,-446.7333 797.3392,-434.6637 868,-457.2242 868,-393.4"/>
+</g>
+<!-- sdot -->
+<g id="node15" class="node">
+<title>sdot</title>
+<ellipse fill="#c9a227" stroke="#c9a227" stroke-width="1.1" cx="724" cy="-375.4" rx="3.96" ry="3.96"/>
+</g>
+<!-- slope&#45;&gt;sdot -->
+<g id="edge18" class="edge">
+<title>slope&#45;&gt;sdot</title>
+<path fill="none" stroke="#c9a227" stroke-width="1.2" stroke-dasharray="5,2" d="M125.6512,-265.257C133.7969,-272.0763 143.6734,-278.8672 154,-282.6 187.7188,-294.7886 774.0831,-278.8188 799,-304.6 824.4865,-330.9706 761.1863,-360.4632 734.8534,-371.203"/>
+<polygon fill="#c9a227" stroke="#c9a227" stroke-width="1.2" points="733.616,-369.0577 728.0071,-373.9098 735.4177,-373.6144 733.616,-369.0577"/>
+</g>
+<!-- cov&#45;&gt;slope -->
+<g id="edge9" class="edge">
+<title>cov:w&#45;&gt;slope:s</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M241,-140.1C174.2965,-140.1 109.7043,-146.0263 105.2451,-208.5388"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="102.7944,-208.5192 105,-215.6 107.6915,-208.6892 102.7944,-208.5192"/>
+</g>
+<!-- note -->
+<g id="node16" class="node">
+<title>note</title>
+<text text-anchor="start" x="190.429" y="-28.3" font-family="Arial" font-size="9.00" fill="#000000">Estimates: mathematics, science, print reading (one panel each), 5 PVs pooled; b, c′ in PISA points; a in OTL units per SD of SES</text>
+<text text-anchor="start" x="190.429" y="-17.5" font-family="Arial" font-size="9.00" fill="#000000">Random SES slope (dot on c′_w): s ON ICT SESB; c′_w = mean slope γ_10</text>
+<text text-anchor="start" x="190.429" y="-6.7" font-family="Arial" font-size="9.00" fill="#000000">MLR · TWOLEVEL · weights W1/W2 · FIML · same MODEL CONSTRAINT in every model</text>
+</g>
+<!-- cov&#45;&gt;note -->
+<!-- hb1 -->
+<!-- hb2 -->
+<!-- hb1&#45;&gt;hb2 -->
+<!-- hb3 -->
+<!-- hb2&#45;&gt;hb3 -->
+<!-- sesw&#45;&gt;otlw -->
+<g id="edge13" class="edge">
+<title>sesw&#45;&gt;otlw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M587,-357.2128C587,-334.4683 587,-295.4108 587,-269.7965"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="589.4501,-269.6327 587,-262.6327 584.5501,-269.6327 589.4501,-269.6327"/>
+<text text-anchor="start" x="587" y="-307.3" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;a_w = 0.139 &#160;</text>
+</g>
+<!-- sesw&#45;&gt;sdot -->
+<g id="edge15" class="edge">
+<title>sesw&#45;&gt;sdot</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M641.0508,-375.4C667.2964,-375.4 693.5421,-375.4 719.7877,-375.4"/>
+</g>
+<!-- otlw&#45;&gt;yw -->
+<g id="edge14" class="edge">
+<title>otlw&#45;&gt;yw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M625.8298,-262.6745C677.3616,-286.6616 768.1763,-328.934 822.7523,-354.3381"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="821.8431,-356.6172 829.2232,-357.3501 823.9109,-352.1749 821.8431,-356.6172"/>
+<text text-anchor="start" x="735" y="-307.3" font-family="Arial" font-size="9.00" fill="#52514e"> &#160;b_w = 31.0 &#160;</text>
+</g>
+<!-- otlw&#45;&gt;note -->
+<!-- hw1 -->
+<!-- hw2 -->
+<!-- hw1&#45;&gt;hw2 -->
+<!-- hw3 -->
+<!-- hw2&#45;&gt;hw3 -->
+<!-- sdot&#45;&gt;yw -->
+<g id="edge16" class="edge">
+<title>sdot&#45;&gt;yw</title>
+<path fill="none" stroke="#52514e" stroke-width="1.2" d="M728.1543,-375.4C740.8115,-375.4 780.0881,-375.4 813.806,-375.4"/>
+<polygon fill="#52514e" stroke="#52514e" stroke-width="1.2" points="813.9051,-377.8501 820.9051,-375.4 813.905,-372.9501 813.9051,-377.8501"/>
+<text text-anchor="start" x="747.5934" y="-381.1" font-family="Arial" font-size="9.00" fill="#52514e">c′_w = 18.1</text>
+</g>
+</g>
+</svg>
+
+</svg>

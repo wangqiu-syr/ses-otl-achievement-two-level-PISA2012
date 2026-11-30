@@ -1,0 +1,48 @@
+// Paper 2, Figure B: the two-level triangle in the multilevel SEM framework with LATENT school means (M2;
+// Preacher, Zyphur & Zhang, 2010; Ludtke et al., 2008). SESR, OTLR and Y are each split by Mplus into a
+// within part and a latent school mean (circles). Covariates omitted from the drawing. Render from repo root:
+//   dot -Tpng -Gdpi=200 paper2/figures/p2_triangle_msem.dot -o paper2/figures/p2_triangle_msem.png
+//   dot -Tsvg           paper2/figures/p2_triangle_msem.dot -o paper2/figures/p2_triangle_msem.svg
+digraph tri_msem {
+  graph [rankdir=TB, fontname="Inter", fontsize=11, bgcolor="#fcfcfb", nodesep=0.6, ranksep=0.55,
+         pad=0.3, labelloc=t, label=<<B>The two-level iron triangle: multilevel SEM</B><BR/><FONT COLOR="#52514e">latent school means (M2) · squares = observed · circles = latent</FONT><BR/> >, newrank=true, compound=true, labeljust=l];
+  node  [fontname="Inter", fontsize=10, color="#2a78d6", fillcolor="#eef4fc", style="filled", penwidth=1.1];
+  edge  [color="#52514e", arrowsize=0.7, penwidth=1.2, fontname="Inter", fontsize=10, fontcolor="#52514e"];
+
+
+  subgraph cluster_b {
+    label=<<B>Between schools: the gold layer</B>  <FONT COLOR="#52514e">(%BETWEEN%)</FONT>>;
+    style="rounded,filled"; color="#c9a227"; fillcolor="#fbf6e6"; margin=16; penwidth=1.4;
+    sesb [shape=circle, width=1.0, fixedsize=true, label=<<B>SES</B><BR/><FONT POINT-SIZE="8">latent<BR/>school mean</FONT>>, color="#c9a227", fillcolor="#fff9e8"];
+    otlb [shape=circle, width=1.0, fixedsize=true, label=<<B>OTL</B><BR/><FONT POINT-SIZE="8">latent<BR/>school mean</FONT>>, color="#c9a227", fillcolor="#fff9e8"];
+    yb   [shape=circle, width=1.0, fixedsize=true, label=<<B>Y</B><BR/><FONT POINT-SIZE="8">random<BR/>intercept</FONT>>, color="#c9a227", fillcolor="#fff9e8"];
+    cov  [shape=box, label=<<FONT POINT-SIZE="8">ICT resources · PRIV · TCSH · DISC · COGA</FONT>>, style="filled,dashed", color="#a9a8a3", fillcolor="#ffffff"];
+    {rank=same; sesb; yb}
+    sesb -> otlb [label=<  a<SUB>b</SUB>>];
+    otlb -> yb   [label=<  b<SUB>b</SUB>>];
+    sesb -> yb   [label=<c′<SUB>b</SUB>>];
+    cov  -> yb   [style=dashed, color="#a9a8a3"];
+  }
+
+  subgraph cluster_w {
+    label=<<B>Within schools: the iron layer</B>  <FONT COLOR="#52514e">(%WITHIN%)</FONT>>;
+    style="rounded,filled"; color="#52514e"; fillcolor="#ffffff"; margin=16; penwidth=1.4;
+    sesw [shape=box, label=<<B>SESR</B><BR/><FONT POINT-SIZE="8">student SES (uncentred)</FONT>>];
+    otlw [shape=box, label=<<B>OTLR</B><BR/><FONT POINT-SIZE="8">student OTL (uncentred)<BR/>(FIML: missing for 1/3)</FONT>>];
+    yw   [shape=box, label=<<B>Y</B><BR/><FONT POINT-SIZE="8">achievement PV / 10</FONT>>];
+    {rank=same; sesw; yw}
+    sesw -> otlw [label=<  a<SUB>w</SUB>>];
+    otlw -> yw   [label=<  b<SUB>w</SUB>>];
+    sesw -> yw   [label=<c′<SUB>w</SUB>>];
+  }
+
+  // each observed variable's school-level part is the latent mean above it (Mplus: on neither WITHIN nor BETWEEN)
+  sesb -> sesw [style=dashed, color="#c9a227", arrowhead=none, weight=20];
+  otlb -> otlw [style=dashed, color="#c9a227", arrowhead=none, constraint=false];
+  yb   -> yw   [style=dashed, color="#c9a227", arrowhead=none, weight=20];
+
+  note [shape=note, style="filled", color="#d9d8d3", fillcolor="#ffffff", fontsize=9,
+        label=<<B>Dashed gold lines:</B> the same variable; its school-level part is a latent mean,<BR ALIGN="LEFT"/>so sampling error in the observed school mean does not bias a_b, b_b, c′_b<BR ALIGN="LEFT"/><B>M2:</B> random intercept · MLR · weights W1/W2 · same MODEL CONSTRAINT as M1<BR ALIGN="LEFT"/><B>Not in the plan:</B> SES and OTL as item-level factors (full two-level SEM)<BR ALIGN="LEFT"/>>];
+
+  otlw -> note [style=invis, weight=5];
+}

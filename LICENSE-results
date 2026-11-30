@@ -1,0 +1,9 @@
+The text of the documentation (README.md, data/README.md, paper2/**/*.md), the result files
+(paper2/results/), the Mplus outputs (paper2/**/*.out) and the figures (paper2/figures/) are
+Copyright (c) 2026 Qiu Wang and Yue Zhang, and are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The code is licensed separately under the MIT License (LICENSE). The files copied from
+Paper 1's repository keep that repository's licences. The PISA 2012 data are (c) OECD and are
+not included.

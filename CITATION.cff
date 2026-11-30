@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use the results, please cite the EdArXiv preprint (preferred-citation; DOI added after posting); if you use the code or the Mplus runs, please cite the software (Zenodo DOI added after the first release)."
+type: software
+title: "Where Opportunity to Learn Is Sorted: Code, Mplus Runs and Results"
+version: "1.0.0"
+date-released: "2026-11-30"
+# Zenodo reads .zenodo.json, which also gives MIT. The code is MIT (LICENSE); the text,
+# results and figures are CC BY 4.0 (LICENSE-results). Update date-released if the release date changes.
+license: MIT
+repository-code: "https://github.com/wangqiu-syr/ses-otl-achievement-two-level-PISA2012"
+keywords:
+  - socioeconomic status
+  - opportunity to learn
+  - mediation
+  - multilevel structural equation model
+  - between-school differences
+  - PISA 2012
+authors:
+  - family-names: Wang
+    given-names: Qiu
+    affiliation: Syracuse University
+    orcid: "https://orcid.org/0000-0003-1635-8050"
+  - family-names: Zhang
+    given-names: Yue
+    affiliation: Google
+    orcid: "https://orcid.org/0000-0002-9070-9990"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Where Opportunity to Learn Is Sorted: A Two-Level Iron Triangle of SES, OTL and Achievement in US PISA 2012"
+  authors:
+    - family-names: Wang
+      given-names: Qiu
+      affiliation: Syracuse University
+      orcid: "https://orcid.org/0000-0003-1635-8050"
+    - family-names: Zhang
+      given-names: Yue
+      affiliation: Google
+      orcid: "https://orcid.org/0000-0002-9070-9990"
+  journal: "EdArXiv"
+  year: 2026
+references:
+  - type: software
+    title: "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012"
+    authors:
+      - family-names: Wang
+        given-names: Qiu
+      - family-names: Zhang
+        given-names: Yue
+    year: 2026
+    doi: "10.5281/zenodo.24665331"
+  - type: article
+    title: "Opportunity to learn, socioeconomic status and school ICT in US achievement: From TIMSS 2011 to PISA 2012"
+    authors:
+      - family-names: Wang
+        given-names: Qiu
+      - family-names: Zhang
+        given-names: Yue
+    journal: "EdArXiv"
+    year: 2026
+    doi: "10.35542/osf.io/xsv5g_v1"

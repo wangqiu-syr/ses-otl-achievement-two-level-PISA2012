@@ -1,0 +1,9 @@
+"file","ict","sample","schools","students","min_per_school","median_per_school","max_per_school","students_with_otl","private_schools"
+"b_res_fiml","res","fiml",139,4460,14,33,40,2901,9
+"b_res_cc","res","cc",136,2841,10,21,28,2841,9
+"b_res_cba","res","cba",139,2270,6,17,20,1473,9
+"b_res_escs","res","escs",139,4445,14,33,40,2893,9
+"b_use_fiml","use","fiml",146,4673,14,33,40,3040,9
+"b_use_cc","use","cc",142,2955,10,21,28,2955,9
+"b_use_cba","use","cba",146,2379,6,17,20,1546,9
+"b_use_escs","use","escs",146,4657,14,33,40,3031,9

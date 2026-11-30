@@ -1,0 +1,44 @@
+// Paper 2, Figure A: the two-level triangle as a path model with OBSERVED school means (M1; M3 is the
+// random-intercept version). Squares = observed variables. Covariates (ICT resources, four controls)
+// predict school-mean achievement and are left out of the drawing. Render from the repo root:
+//   dot -Tpng -Gdpi=200 paper2/figures/p2_triangle_path.dot -o paper2/figures/p2_triangle_path.png
+//   dot -Tsvg           paper2/figures/p2_triangle_path.dot -o paper2/figures/p2_triangle_path.svg
+digraph tri_path {
+  graph [rankdir=TB, fontname="Inter", fontsize=11, bgcolor="#fcfcfb", nodesep=0.6, ranksep=0.55,
+         pad=0.3, labelloc=t, label=<<B>The two-level triangle: multilevel path model</B><BR/><FONT COLOR="#52514e">observed school means (PM1, PM2) · squares = observed variables</FONT><BR/> >, newrank=true, labeljust=l];
+  node  [shape=box, fontname="Inter", fontsize=10, color="#2a78d6", fillcolor="#eef4fc", style="filled", penwidth=1.1];
+  edge  [color="#52514e", arrowsize=0.7, penwidth=1.2, fontname="Inter", fontsize=10, fontcolor="#52514e"];
+
+
+  subgraph cluster_b {
+    label=<<B>Between schools</B>  <FONT COLOR="#52514e">(Mplus %BETWEEN%)</FONT>>;
+    style="rounded,filled"; color="#c9a227"; fillcolor="#fbf6e6"; margin=16; penwidth=1.4;
+    sesb [label=<<B>SESB</B><BR/><FONT POINT-SIZE="8">school-mean SES</FONT>>, color="#c9a227", fillcolor="#fff9e8"];
+    otlb [label=<<B>OTLB</B><BR/><FONT POINT-SIZE="8">school-mean OTL</FONT>>, color="#c9a227", fillcolor="#fff9e8"];
+    yb   [label=<<B>Y (school)</B><BR/><FONT POINT-SIZE="8">school-mean achievement</FONT>>, color="#c9a227", fillcolor="#fff9e8"];
+    cov  [label=<<FONT POINT-SIZE="8">ICT resources · PRIV · TCSH · DISC · COGA</FONT>>, style="filled,dashed", color="#a9a8a3", fillcolor="#ffffff"];
+    {rank=same; sesb; yb}
+    sesb -> otlb [label=<  a<SUB>b</SUB>>];
+    otlb -> yb   [label=<  b<SUB>b</SUB>>];
+    sesb -> yb   [label=<c′<SUB>b</SUB>>];
+    cov  -> yb   [style=dashed, color="#a9a8a3"];
+  }
+
+  subgraph cluster_w {
+    label=<<B>Within schools</B>  <FONT COLOR="#52514e">(Mplus %WITHIN%)</FONT>>;
+    style="rounded,filled"; color="#52514e"; fillcolor="#ffffff"; margin=16; penwidth=1.4;
+    sesw [label=<<B>SESW</B><BR/><FONT POINT-SIZE="8">SES − school mean</FONT>>];
+    otlw [label=<<B>OTLW</B><BR/><FONT POINT-SIZE="8">OTL − school mean<BR/>(FIML: missing for 1/3)</FONT>>];
+    yw   [label=<<B>Y (student)</B><BR/><FONT POINT-SIZE="8">achievement PV / 10</FONT>>];
+    {rank=same; sesw; yw}
+    sesw -> otlw [label=<  a<SUB>w</SUB>>];
+    otlw -> yw   [label=<  b<SUB>w</SUB>>];
+    sesw -> yw   [label=<c′<SUB>w</SUB>>];
+  }
+
+  note [shape=note, style="filled", color="#d9d8d3", fillcolor="#ffffff", fontsize=9,
+        label=<<B>Per level:</B> indirect = a × b · total = a × b + c′ · share = indirect / total<BR ALIGN="LEFT"/><B>Between minus within:</B> ΔIE = IE<SUB>B</SUB> − IE<SUB>W</SUB> · ΔPM = PM<SUB>B</SUB> − PM<SUB>W</SUB><BR ALIGN="LEFT"/><B>M1:</B> c′_w is the mean of the random SES slope, s ON ICT SESB (γ_11, γ_12)<BR ALIGN="LEFT"/><B>M3:</B> random intercept only · MLR · weights W1/W2<BR ALIGN="LEFT"/>>];
+
+  sesb -> sesw [style=invis, weight=20]; yb -> yw [style=invis, weight=20];
+  otlw -> note [style=invis, weight=5];
+}
