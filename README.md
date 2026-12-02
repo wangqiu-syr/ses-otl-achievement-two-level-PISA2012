@@ -14,10 +14,10 @@ The code, Mplus inputs and outputs, and results behind every number in the prepr
 [![Code: MIT](https://img.shields.io/badge/code-MIT-2da44e)](LICENSE)
 [![Text, figures, results: CC BY 4.0](https://img.shields.io/badge/text%2C%20figures%2C%20results-CC%20BY%204.0-bf8700)](LICENSE-results)
 
-**Paper (preprint):** EdArXiv, DOI to be added after posting. Please cite the paper (see *How to cite*). Its supplement (S1–S17), posted with the preprint, is cited below as "Supplement".
+**Paper (preprint):** EdArXiv, DOI to be added after posting. Please cite the paper (see [How to cite](#how-to-cite)). Its supplement (S1–S17), posted with the preprint, is cited below as "Supplement".
 
 > [!IMPORTANT]
-> The analyses are **exploratory and were not preregistered**: they were chosen after the results of the authors' earlier two-level analysis of these data (Paper 1; Wang & Zhang, 2026a) were known. Every decision is dated in Supplement S2 and [`paper2/decisions.md`](paper2/decisions.md). The timeline, the hash of the frozen plan and the release checks are in [`PROVENANCE.md`](PROVENANCE.md).
+> The analyses are **exploratory and were not preregistered**: they were chosen after the results of the authors' earlier two-level analysis of these data (Paper 1; Wang & Zhang, 2026a) were known. Every decision is dated in Supplement S2 and detailed in [`paper2/decisions.md`](paper2/decisions.md). The frozen plan (commit `ae693a4` in the private working repository), its SHA-256 and the release checks are in [`PROVENANCE.md`](PROVENANCE.md); the plan and the original decision log are available from the authors on request.
 
 ## Quick start
 
@@ -33,7 +33,7 @@ The code, Mplus inputs and outputs, and results behind every number in the prepr
    install.packages(c("MplusAutomation", "haven", "digest", "MASS", "DiagrammeR", "DiagrammeRsvg", "rsvg"))
    ```
 
-2. **Get the data.** Download the PISA 2012 US file from the OECD and save it at `data/raw/pisa2012/user_sav/US_PISA_2012_STSCH.sav` (see *Data*; the data are not in this repository).
+2. **Get the data.** Download the PISA 2012 US file from the OECD and save it at `data/raw/pisa2012/user_sav/US_PISA_2012_STSCH.sav` (see [Data](#data); the data are not in this repository).
 3. **Run**, in R with the repository root as the working directory:
 
    ```r
@@ -44,7 +44,7 @@ The code, Mplus inputs and outputs, and results behind every number in the prepr
    source("paper2/run_all.R"); p2_run_all()
    ```
 
-Step 2 reuses the committed Mplus outputs and refits only the 70 runs whose data files it rebuilds. To refit all 568 runs, see *Instructions*.
+Step 2 reuses the committed Mplus outputs and refits only the 70 runs whose data files it rebuilds. To refit all 568 runs, see [Instructions](#instructions).
 
 Model names: the paper's labels (PM1, PM2, PM3, SEM2, SEM3) are the code names M1, M3, M3B, M2 and M2B in the scripts and the run folders (`paper2/mplus/m1/`, `m3/`, `m3b/`, `m2/`, `m2b/`); Supplement S11 gives the map.
 
@@ -70,7 +70,7 @@ The code reproduces every table and figure of the paper and the supplement from 
 
 - **The main analysis:** five two-level models, three path models with observed school means (PM1–PM3) and two structural equation models with latent school means (SEM2, SEM3), each fitted for 6 outcomes × 5 plausible values: 150 runs in Mplus.
 - **Decisions 7–16** (Supplement S2): Monte Carlo intervals, fit indices, an alternative OTL index, the sensitivity checks asked for in review, a doubly latent model and an item-level decomposition of OTL. With the main runs these make 568 Mplus runs.
-- **Paper 1** supplies the PM1 template, the data preparation and the runs the paper compares with (see *Files from Paper 1*).
+- **Paper 1** supplies the PM1 template, the data preparation and the runs the paper compares with (see [Files from Paper 1](#files-from-paper-1)).
 
 <p align="center"><img src="paper2/figures/p2_models_in_flow.png" alt="The analysis flow and the model ladder: data, inputs, Mplus runs, pooling, Monte Carlo intervals, fit, contrasts and displays, with the five models and the research questions they answer" width="100%"></p>
 
@@ -78,7 +78,7 @@ The code reproduces every table and figure of the paper and the supplement from 
 
 ## Instructions
 
-In R, with the repository root as the working directory, run the two steps of the *Quick start*:
+In R, with the repository root as the working directory, run the two steps of the [Quick start](#quick-start):
 
 ```r
 source("R/b_01_prepare_pisa2012.R"); b01_main()   # 1. analysis files from the PISA file
@@ -210,7 +210,7 @@ Paper 2 reuses part of Paper 1's code and runs, copied unchanged from Paper 1's 
 
 ### What is not in this repository
 
-- The PISA file and every file derived from it (`data/derived/`). They are rebuilt by step 1 of *Instructions*.
+- The PISA file and every file derived from it (`data/derived/`). They are rebuilt by step 1 of [Instructions](#instructions).
 - The paper and its supplement: they are the preprint (EdArXiv).
 - The authors' working notes and the internal review rounds, available on request (listed in [`PROVENANCE.md`](PROVENANCE.md)). Some code comments and result notes name these files.
 
@@ -236,7 +236,7 @@ Paper 2 reuses part of Paper 1's code and runs, copied unchanged from Paper 1's 
 | Path | Contents |
 |---|---|
 | `paper2/run_all.R` | runs every step in order |
-| `paper2/R/` | the programs (see *Description of programs*) |
+| `paper2/R/` | the programs (see [Description of programs](#description-of-programs)) |
 | `paper2/mplus/` | inputs and outputs of all 568 runs, one folder per model or check |
 | `paper2/results/` | every result file the preprint cites, indexed by its `README.md` |
 | `paper2/figures/` | figures (.dot, .svg, .png) |
@@ -245,7 +245,7 @@ Paper 2 reuses part of Paper 1's code and runs, copied unchanged from Paper 1's 
 | `R/`, `mplus/b4/`, `results/b/` | the files from Paper 1 (see above) |
 | `data/` | `README.md` only; the data are not in the repository |
 | `PROVENANCE.md` | the timeline, the hash of the frozen plan, the check of the Paper 1 files and the release checks |
-| `LICENSE`, `LICENSE-results` | the licences (see *License*) |
+| `LICENSE`, `LICENSE-results` | the licences (see [License](#license)) |
 | `CITATION.cff`, `.zenodo.json` | citation metadata; Zenodo reads `.zenodo.json` (software, licence MIT for the code; the text, results and figures are CC BY 4.0). The link to the preprint ("is supplement to") is added once the preprint has its DOI. |
 
 ## How to cite
@@ -276,7 +276,7 @@ and, for the code and results, the software:
 }
 ```
 
-Please also cite the studies this one builds on: Zhang and Wang (2020), the one-level triangle in TIMSS 2011; Wang and Zhang (2026a), Paper 1, the earlier two-level analysis; and Wang and Zhang (2026b), the school-means estimate (see *References*).
+Please also cite the studies this one builds on: Zhang and Wang (2020), the one-level triangle in TIMSS 2011; Wang and Zhang (2026a), Paper 1, the earlier two-level analysis; and Wang and Zhang (2026b), the school-means estimate (see [References](#references)).
 
 Code: https://github.com/wangqiu-syr/ses-otl-achievement-two-level-PISA2012. Citation metadata: [`CITATION.cff`](CITATION.cff).
 
