@@ -3,7 +3,7 @@ message: "If you use the results, please cite the EdArXiv preprint (preferred-ci
 type: software
 title: "Where Opportunity to Learn Is Sorted: Code, Mplus Runs and Results"
 version: "1.0.0"
-date-released: "2026-11-30"
+date-released: "2026-12-02"
 # Zenodo reads .zenodo.json, which also gives MIT. The code is MIT (LICENSE); the text,
 # results and figures are CC BY 4.0 (LICENSE-results). Update date-released if the release date changes.
 license: MIT

@@ -2,7 +2,7 @@
 
 The code, Mplus inputs and outputs, and results behind every number in the preprint: a two-level analysis of socioeconomic status (SES), opportunity to learn (OTL) and achievement, within and between US schools.
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) and [Yue Zhang](https://orcid.org/0000-0002-9070-9990) (Google) · Version 1.0.0 · November 2026 · Software archive: Zenodo, DOI to be added after release
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) and [Yue Zhang](https://orcid.org/0000-0002-9070-9990) (Google) · Version 1.0.0 · December 2026 · Software archive: Zenodo, DOI to be added after release
 
 [![Preprint: EdArXiv](https://img.shields.io/badge/preprint-EdArXiv-1f6feb)](#how-to-cite)
 ![Analyses: exploratory, not preregistered](https://img.shields.io/badge/analyses-exploratory%20%C2%B7%20not%20preregistered-e36209)
@@ -17,7 +17,7 @@ The code, Mplus inputs and outputs, and results behind every number in the prepr
 **Paper (preprint):** EdArXiv, DOI to be added after posting. Please cite the paper (see *How to cite*). Its supplement (S1–S17), posted with the preprint, is cited below as "Supplement".
 
 > [!IMPORTANT]
-> The analyses are **exploratory and were not preregistered**: they were chosen after the results of the authors' earlier two-level analysis of these data (Paper 1; Wang & Zhang, 2026a) were known. Every decision is dated in Supplement S2 and, with the full procedures for decisions 7–9 and 16, in [`paper2/decisions.md`](paper2/decisions.md); the plan (committed at `ae693a4` in the authors' private working repository; see *Dates of the decisions*) and the original working log of the decisions (under an older numbering, which S2 maps) are available from the authors on request.
+> The analyses are **exploratory and were not preregistered**: they were chosen after the results of the authors' earlier two-level analysis of these data (Paper 1; Wang & Zhang, 2026a) were known. Every decision is dated in Supplement S2 and, with the full procedures for decisions 7–9 and 16, in [`paper2/decisions.md`](paper2/decisions.md); the plan (committed at `ae693a4` in the authors' private working repository; see *Provenance and timeline*) and the original working log of the decisions (under an older numbering, which S2 maps) are available from the authors on request.
 
 Model names: the paper's labels (PM1, PM2, PM3, SEM2, SEM3) are the code names M1, M3, M3B, M2 and M2B in the scripts and the run folders (`paper2/mplus/m1/`, `m3/`, `m3b/`, `m2/`, `m2b/`); Supplement S11 gives the map.
 
@@ -166,7 +166,7 @@ Times are from a Windows 11 laptop with 14 logical cores. Memory use was not mea
 | `paper2/R/p2_10_doubly_latent.R`, `p2_11_dl_decomposition.R` | the doubly latent model (decision 15) and OTL as a factor of its items (decision 16) |
 | `paper2/R/p2_12_fig_models.R` | Figures 1–3 and Supplement Figure S2 |
 | `paper2/R/p2_13_s7cba.R` | pools the 12 decision-10 runs (PM1 for the computer-test takers) into `p2_s7_cba.csv`; their inputs were written by an earlier script that is not kept |
-| `paper2/tests/test_p2.R` | 44 tests |
+| `paper2/tests/test_p2.R` | 44 tests (43 without the analysis files in `data/derived/`: one test checks that they exist) |
 
 ## Instructions
 
@@ -202,13 +202,23 @@ source("paper2/run_all.R"); p2_run_all()
 
 `runModels()` runs one input at a time; running several Mplus processes in parallel (7 at a time: about 6.5 minutes) gives the same outputs. The 12 decision-10 runs (`paper2/mplus/s7cba/`) are refitted from their committed inputs, which were written by an earlier script that is not kept; `p2_13_s7cba.R` pools them.
 
-**Checks made before release (2026-11-28 on the working repository; the first one repeated on 2026-11-29 on the files of this repository):**
+### Reproducibility and verification
 
-- A clean copy of the repository plus the PISA file: `b01_main()` and `p2_run_all()` rebuilt the four analysis files byte for byte. In the check of 2026-11-29, on the files of this repository, all 41 CSV files in `paper2/results/` (34 at the top level and the 7 table files in `displays/`) and its README were byte-identical, and so were the figures; the other two of its 44 files, the text reports `p2_gate.md` and `displays/displays.md`, differ only in their "run on" date. (The first check, on 2026-11-28, compared the 33 CSV files the folder held then, with the same result; the figures then differed only in line endings.)
-- All 568 runs were refitted from scratch. Every estimate, standard error and log-likelihood matched the committed outputs: 548 runs directly, and the 20 archived runs with their own data. On the refitted outputs, 40 of the 42 files the results folder held then were byte-identical; `p2_gate.md` and `displays/displays.md` differ only in their "run on" date.
-- All 44 tests passed.
+Before release, the pipeline was checked from a clean copy of the repository plus the PISA file:
 
-**Dates of the decisions.** The dates in Supplement S2 come from the commits of the authors' working repository, which also holds Paper 1's full history and stays private; this repository starts from a fresh history. The plan was frozen at commit `ae693a4` (2026-11-24 21:48 UTC) of that private repository, so the hash cannot be looked up here; the plan file as committed there (`paper2/plan.md`, 9,460 bytes, LF line endings) has the SHA-256 `acf5d3150e9cce9c5d872c72151f1005af6a7881dabce31f4e2adf22f445fd1e`, which anyone given the file on request can check. The working history can be shown to reviewers or editors on request.
+- **Exact output match (2026-11-29, on the files of this repository).** `b01_main()` and `p2_run_all()` rebuilt the four analysis files byte for byte. All 41 CSV files in `paper2/results/` (34 at the top level and 7 in `displays/`), its README and the figures were byte-identical to the committed ones. The other two of its 44 files, the text reports `p2_gate.md` and `displays/displays.md`, differ only in their "run on" date.
+- **Model refitting (2026-11-28, on the working repository).** All 568 Mplus runs were refitted from scratch. Every estimate, standard error and log-likelihood matched the committed outputs: 548 runs directly, and the 20 archived runs of decision 9 with their own data (see *Instructions*). Runs that needed the retry rule are listed in `paper2/results/p2_convergence.csv` and the other convergence files.
+- **Test suite.** All 44 tests passed. Without the analysis files in `data/derived/`, 43 tests run and pass (one test checks that those files exist).
+
+### Provenance and timeline
+
+This public repository starts from a fresh commit history. The full development history stays in the authors' private working repository because it also holds the code and materials of Paper 1. The commit hashes below belong to that repository, so they cannot be looked up here; the history can be shown to reviewers or editors on request.
+
+- **2026-11-24:** the analysis plan (`paper2/plan.md`) was frozen at commit `ae693a4` (21:48 UTC), before any Paper 2 model was run. The file as committed there (9,460 bytes, LF line endings) has the SHA-256 `acf5d3150e9cce9c5d872c72151f1005af6a7881dabce31f4e2adf22f445fd1e`, which anyone given the file on request can check. Decisions S, 1 and 2 were made with the plan.
+- **2026-11-25 to 2026-11-28:** decisions 3–16 were made after seeing results: during the main runs (3–9), after the first author's question (10) and after the internal review (11–16). These include the Monte Carlo intervals (7), the alternative OTL index (9) and the sensitivity checks (6, 11–14). Decision 16 was written down before any of its runs.
+- **2026-11-28 and 2026-11-29:** the refit and the clean-copy checks above.
+
+The plan does not make this a preregistered study: it was written after the results of Paper 1 were known (see the note at the top). Supplement S2 dates every decision, and [`paper2/decisions.md`](paper2/decisions.md) gives the full procedures for decisions 7–9 and 16.
 
 ## List of tables and figures
 

@@ -1,6 +1,8 @@
 {
   "title": "Where Opportunity to Learn Is Sorted: Code, Mplus Runs and Results",
   "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
   "description": "<p>Code, Mplus inputs and outputs (568 runs) and results of a two-level analysis of socioeconomic status (SES), opportunity to learn (OTL) and achievement in US PISA 2012 (4,460 students in 139 schools; six outcomes, five plausible values). Within schools, about 15–19% of the association between SES and achievement goes through OTL; between schools, 39–56% in mathematics, science and reading (path model with observed school means) and 50–75% with latent school means. The between-school indirect path is larger in all 30 outcome-by-model cells. The data are observational: the decomposition describes associations, not causal effects. The analyses are exploratory and were not preregistered; every decision is dated in the supplement (S2). The paper and its supplement are the EdArXiv preprint; the README says how to reproduce every number.</p><p>Licences: code MIT (LICENSE); text, results and figures CC BY 4.0 (LICENSE-results). The PISA 2012 data are © OECD and are not included; data/README.md explains how to obtain them.</p>",
   "creators": [
     {"name": "Wang, Qiu", "affiliation": "Syracuse University", "orcid": "0000-0003-1635-8050"},
