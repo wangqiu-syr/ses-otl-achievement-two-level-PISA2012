@@ -1,8 +1,16 @@
 cff-version: 1.2.0
-message: "If you use the results, please cite the EdArXiv preprint (preferred-citation; DOI added after posting); if you use the code or the Mplus runs, please cite the software (Zenodo DOI added after the first release)."
+message: "If you use the results, please cite the EdArXiv preprint (preferred-citation; DOI added after posting); if you use the code or the Mplus runs, please cite the software (Zenodo, all versions: 10.5281/zenodo.24762288)."
 type: software
 title: "Where Opportunity to Learn Is Sorted: Code, Mplus Runs and Results"
-version: "1.0.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.24762288"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24762288"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.24762289"
+    description: "Version 1.0.0"
 date-released: "2026-12-02"
 # Zenodo reads .zenodo.json, which also gives MIT. The code is MIT (LICENSE); the text,
 # results and figures are CC BY 4.0 (LICENSE-results). Update date-released if the release date changes.

@@ -2,8 +2,9 @@
 
 The code, Mplus inputs and outputs, and results behind every number in the preprint: a two-level analysis of socioeconomic status (SES), opportunity to learn (OTL) and achievement, within and between US schools.
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) and [Yue Zhang](https://orcid.org/0000-0002-9070-9990) (Google) · Version 1.0.0 · December 2026 · Software archive: Zenodo, DOI to be added after release
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) and [Yue Zhang](https://orcid.org/0000-0002-9070-9990) (Google) · Version 1.0.1 · December 2026 · Software archive: Zenodo, https://doi.org/10.5281/zenodo.24762288
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762288.svg)](https://doi.org/10.5281/zenodo.24762288)
 [![Preprint: EdArXiv](https://img.shields.io/badge/preprint-EdArXiv-1f6feb)](#how-to-cite)
 ![Analyses: exploratory, not preregistered](https://img.shields.io/badge/analyses-exploratory%20%C2%B7%20not%20preregistered-e36209)
 ![Mplus 9.1](https://img.shields.io/badge/Mplus-9.1-6f42c1)
@@ -256,7 +257,7 @@ Please cite the paper:
 
 and, for the code and results, the software:
 
-> Wang, Q., & Zhang, Y. (2026d). *Where opportunity to learn is sorted: Code, Mplus runs and results* (Version 1.0.0) [Computer software]. Zenodo. DOI to be added after release
+> Wang, Q., & Zhang, Y. (2026d). *Where opportunity to learn is sorted: Code, Mplus runs and results* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24762288
 
 ```bibtex
 @misc{wang_zhang_2026_otl_sorted,
@@ -269,10 +270,10 @@ and, for the code and results, the software:
 @software{wang_zhang_2026_otl_sorted_code,
   author    = {Wang, Qiu and Zhang, Yue},
   title     = {Where Opportunity to Learn Is Sorted: Code, Mplus Runs and Results},
-  version   = {1.0.0},
+  version   = {1.0.1},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {to be added}
+  doi       = {10.5281/zenodo.24762288}
 }
 ```
 
