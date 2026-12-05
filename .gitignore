@@ -23,6 +23,9 @@ Thumbs.db
 *.swp
 *~
 *.pdf
+# the paper and its supplement as posted (EdArXiv), and only these two PDFs
+!paper2/paper/paper2.pdf
+!paper2/paper/supplement.pdf
 
 # --- Mplus: inputs (.inp) and outputs (.out) are committed; data and temporary files are not --
 *.gh5

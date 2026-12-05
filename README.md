@@ -2,10 +2,10 @@
 
 The code, Mplus inputs and outputs, and results behind every number in the preprint: a two-level analysis of socioeconomic status (SES), opportunity to learn (OTL) and achievement, within and between US schools.
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) and [Yue Zhang](https://orcid.org/0000-0002-9070-9990) (Google) · Version 1.0.1 · December 2026 · Software archive: Zenodo, https://doi.org/10.5281/zenodo.24762288
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) and [Yue Zhang](https://orcid.org/0000-0002-9070-9990) (Google) · Version 1.0.2 · December 2026 · Software archive: Zenodo, https://doi.org/10.5281/zenodo.24762288
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762288.svg)](https://doi.org/10.5281/zenodo.24762288)
-[![Preprint: EdArXiv](https://img.shields.io/badge/preprint-EdArXiv-1f6feb)](#how-to-cite)
+[![Preprint: EdArXiv](https://img.shields.io/badge/preprint-EdArXiv-1f6feb)](https://doi.org/10.35542/osf.io/2zm94_v1)
 ![Analyses: exploratory, not preregistered](https://img.shields.io/badge/analyses-exploratory%20%C2%B7%20not%20preregistered-e36209)
 ![Mplus 9.1](https://img.shields.io/badge/Mplus-9.1-6f42c1)
 ![R 4.5.1](https://img.shields.io/badge/R-4.5.1-276DC3?logo=r&logoColor=white)
@@ -15,7 +15,7 @@ The code, Mplus inputs and outputs, and results behind every number in the prepr
 [![Code: MIT](https://img.shields.io/badge/code-MIT-2da44e)](LICENSE)
 [![Text, figures, results: CC BY 4.0](https://img.shields.io/badge/text%2C%20figures%2C%20results-CC%20BY%204.0-bf8700)](LICENSE-results)
 
-**Paper (preprint):** EdArXiv, DOI to be added after posting. Please cite the paper (see [How to cite](#how-to-cite)). Its supplement (S1–S17), posted with the preprint, is cited below as "Supplement".
+**Paper (preprint):** EdArXiv, https://doi.org/10.35542/osf.io/2zm94_v1. Please cite the paper (see [How to cite](#how-to-cite)). The paper and its supplement (S1–S17) are in [`paper2/paper/`](paper2/paper/): `paper2.pdf` is the file posted on EdArXiv, and `supplement.pdf` is cited below as "Supplement".
 
 > [!IMPORTANT]
 > The analyses are **exploratory and were not preregistered**: they were chosen after the results of the authors' earlier two-level analysis of these data (Paper 1; Wang & Zhang, 2026a) were known. Every decision is dated in Supplement S2 and detailed in [`paper2/decisions.md`](paper2/decisions.md). The frozen plan (commit `ae693a4` in the private working repository), its SHA-256 and the release checks are in [`PROVENANCE.md`](PROVENANCE.md); the plan and the original decision log are available from the authors on request.
@@ -127,6 +127,7 @@ source("paper2/run_all.R"); p2_run_all()
 | `paper2/R/p2_10_doubly_latent.R`, `p2_11_dl_decomposition.R` | the doubly latent model (decision 15) and OTL as a factor of its items (decision 16) |
 | `paper2/R/p2_12_fig_models.R` | Figures 1–3 and Supplement Figure S2 |
 | `paper2/R/p2_13_s7cba.R` | pools the 12 decision-10 runs (PM1 for the computer-test takers) into `p2_s7_cba.csv`; their inputs were written by an earlier script that is not kept |
+| `paper2/R/p2_14_reliability.R` | `p2_reliability()`: the reliability of the observed school means (Supplement S15.1), from n per school in the data and the ICCs in the results; checks the table and writes `p2_reliability.csv` |
 | `paper2/tests/test_p2.R` | 44 tests (43 without the analysis files in `data/derived/`: one test checks that they exist) |
 
 ## Computational requirements
@@ -212,7 +213,6 @@ Paper 2 reuses part of Paper 1's code and runs, copied unchanged from Paper 1's 
 ### What is not in this repository
 
 - The PISA file and every file derived from it (`data/derived/`). They are rebuilt by step 1 of [Instructions](#instructions).
-- The paper and its supplement: they are the preprint (EdArXiv).
 - The authors' working notes and the internal review rounds, available on request (listed in [`PROVENANCE.md`](PROVENANCE.md)). Some code comments and result notes name these files.
 
 ## List of tables and figures
@@ -243,21 +243,22 @@ Paper 2 reuses part of Paper 1's code and runs, copied unchanged from Paper 1's 
 | `paper2/figures/` | figures (.dot, .svg, .png) |
 | `paper2/tests/` | `test_p2.R` (44 tests) and fixtures |
 | `paper2/decisions.md` | the dated decisions and the full procedures for decisions 7–9 and 16 |
+| `paper2/paper/` | the paper (`paper2.pdf`, the file posted on EdArXiv) and its supplement (`supplement.pdf`) |
 | `R/`, `mplus/b4/`, `results/b/` | the files from Paper 1 (see above) |
 | `data/` | `README.md` only; the data are not in the repository |
 | `PROVENANCE.md` | the timeline, the hash of the frozen plan, the check of the Paper 1 files and the release checks |
 | `LICENSE`, `LICENSE-results` | the licences (see [License](#license)) |
-| `CITATION.cff`, `.zenodo.json` | citation metadata; Zenodo reads `.zenodo.json` (software, licence MIT for the code; the text, results and figures are CC BY 4.0). The link to the preprint ("is supplement to") is added once the preprint has its DOI. |
+| `CITATION.cff`, `.zenodo.json` | citation metadata; Zenodo reads `.zenodo.json` (software, licence MIT for the code; the text, results and figures are CC BY 4.0) and links the archive to the preprint ("is supplement to"). |
 
 ## How to cite
 
 Please cite the paper:
 
-> Wang, Q., & Zhang, Y. (2026c). *Where opportunity to learn is sorted: A two-level iron triangle of SES, OTL and achievement in US PISA 2012* [Preprint]. EdArXiv. DOI to be added after posting
+> Wang, Q., & Zhang, Y. (2026c). *Where opportunity to learn is sorted: A two-level iron triangle of SES, OTL and achievement in US PISA 2012* [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/2zm94_v1
 
 and, for the code and results, the software:
 
-> Wang, Q., & Zhang, Y. (2026d). *Where opportunity to learn is sorted: Code, Mplus runs and results* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24762288
+> Wang, Q., & Zhang, Y. (2026d). *Where opportunity to learn is sorted: Code, Mplus runs and results* (Version 1.0.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24762288
 
 ```bibtex
 @misc{wang_zhang_2026_otl_sorted,
@@ -265,12 +266,12 @@ and, for the code and results, the software:
   title     = {Where Opportunity to Learn Is Sorted: A Two-Level Iron Triangle of SES, OTL and Achievement in US PISA 2012},
   year      = {2026},
   publisher = {EdArXiv},
-  doi       = {to be added}
+  doi       = {10.35542/osf.io/2zm94_v1}
 }
 @software{wang_zhang_2026_otl_sorted_code,
   author    = {Wang, Qiu and Zhang, Yue},
   title     = {Where Opportunity to Learn Is Sorted: Code, Mplus Runs and Results},
-  version   = {1.0.1},
+  version   = {1.0.2},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24762288}
@@ -310,5 +311,7 @@ Vilhuber, L., Connolly, M., Koren, M., Llull, J., & Morrow, P. (2022). *A templa
 Wang, Q., & Zhang, Y. (2026a). *Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012* [Preprint submitted to EdArXiv]. Code, Mplus files and report: Zenodo. https://doi.org/10.5281/zenodo.24665331
 
 Wang, Q., & Zhang, Y. (2026b). *Opportunity to learn, socioeconomic status and school ICT in US achievement: From TIMSS 2011 to PISA 2012* [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/xsv5g_v1 (code: https://doi.org/10.5281/zenodo.24407221)
+
+Wang, Q., & Zhang, Y. (2026c). *Where opportunity to learn is sorted: A two-level iron triangle of SES, OTL and achievement in US PISA 2012* [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/2zm94_v1
 
 Zhang, Y., & Wang, Q. (2020). Content learning opportunities, computer-based instruction, and students' mathematics and science achievement. *International Journal of Mathematical Education in Science and Technology, 51*(8), 1164–1180. https://doi.org/10.1080/0020739X.2020.1717659

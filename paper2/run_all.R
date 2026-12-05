@@ -18,6 +18,7 @@ p2_run_all <- function(rerun = FALSE, figures = TRUE) {
   step("6    fit indices (decision 8)", { source("paper2/R/p2_06_fit.R"); p2_fit() })
   step("8    Schmidt et al.'s index and EXPUREM (decision 9)", { source("paper2/R/p2_08_d9.R"); p2_d9_main() })
   step("8b   computer-test takers (decision 10)", { source("paper2/R/p2_13_s7cba.R"); p2_s7cba() })
+  step("8c   reliability of the observed school means (Supplement S15.1)", { source("paper2/R/p2_14_reliability.R"); p2_reliability() })
   step("9    checks after review: E2, E3, E5, E6 (decisions 11, 12, 14)", { source("paper2/R/p2_09_review_checks.R"); p2e_main() })
   step("9    replicate-weight check E4 (decision 13)", p2e_e4())
   step("10   doubly latent model (decision 15; reported as failed)",

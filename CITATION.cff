@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use the results, please cite the EdArXiv preprint (preferred-citation; DOI added after posting); if you use the code or the Mplus runs, please cite the software (Zenodo, all versions: 10.5281/zenodo.24762288)."
+message: "If you use the results, please cite the EdArXiv preprint (preferred-citation; 10.35542/osf.io/2zm94_v1); if you use the code or the Mplus runs, please cite the software (Zenodo, all versions: 10.5281/zenodo.24762288)."
 type: software
 title: "Where Opportunity to Learn Is Sorted: Code, Mplus Runs and Results"
-version: "1.0.1"
+version: "1.0.2"
 doi: "10.5281/zenodo.24762288"
 identifiers:
   - type: doi
@@ -11,7 +11,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24762289"
     description: "Version 1.0.0"
-date-released: "2026-12-02"
+date-released: "2026-12-05"
 # Zenodo reads .zenodo.json, which also gives MIT. The code is MIT (LICENSE); the text,
 # results and figures are CC BY 4.0 (LICENSE-results). Update date-released if the release date changes.
 license: MIT
@@ -47,6 +47,8 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-9070-9990"
   journal: "EdArXiv"
   year: 2026
+  doi: "10.35542/osf.io/2zm94_v1"
+  url: "https://osf.io/preprints/edarxiv/2zm94_v1"
 references:
   - type: software
     title: "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012"
