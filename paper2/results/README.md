@@ -24,6 +24,7 @@ Every number in the preprint and its supplement comes from a file here. All file
 |---|---|---|---|
 | `p2_d9*.csv` | Schmidt et al.'s index and EXPUREM: estimates, Monte Carlo check, fit, one-level triangle, the index itself; `*_sum.csv`: the archived first version (sum-scored index) | `p2_08_d9.R` | Table 6, S12 |
 | `p2_s7_cba.csv` | PM1 refitted to the computer-test takers (decision 10) | `p2_13_s7cba.R` (runs in `paper2/mplus/s7cba/`) | Supplement S5 |
+| `p2_reliability.csv` | reliability λ of the observed school means: n per school from the data, ICCs from `p2_mc.csv` and decision 9; checks Table S15.1 (λ from the printed n and ICC) and gives λ from the unrounded values | `p2_14_reliability.R` | S15.1 |
 | `p2_e2.csv` | between-school checks: ESCS, complete cases, school weights (decision 11) | `p2_09_review_checks.R` | S16a |
 | `p2_e3.csv` | measurement error in OTL, reliabilities .89 to .50 (decision 12) | `p2_09_review_checks.R` | S16b |
 | `p2_e4.csv` | replicate-weight check of the one-level triangle (decision 13) | `p2_09_review_checks.R` | S16c |

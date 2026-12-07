@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# PDFs are binary: never convert their line endings (paper2/paper/ must stay byte-identical to EdArXiv)
+*.pdf binary
